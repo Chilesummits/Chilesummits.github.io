@@ -14,7 +14,7 @@ sections:
       columns: '1'
       spacing:
         padding: [0, 0, 0, 0]
-      css_style: 'min-height: 42vh;'
+      css_style: 'min-height: 28vh;'
       background:
         image:
           filename: 'authors/banner-bahia-lomas.jpg'
@@ -24,7 +24,7 @@ sections:
             brightness: 0.85
       section_break:
         fade_bottom: '#ffffff'
-        size: '16rem'
+        size: '10rem'
   - block: resume-biography-3
     content:
       # Choose a user profile to display (a folder name within `content/authors/`)
@@ -94,7 +94,7 @@ sections:
   - block: cta-image-paragraph
     content:
       items:
-        - image: 'research/conservation.svg'
+        - image: 'research/conservation-piuquenes.jpg'
           title: 'Conservación'
           text: >-
             Traduzco los datos poblacionales en acción de conservación: coordinando el plan
